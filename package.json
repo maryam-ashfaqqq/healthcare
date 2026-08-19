@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "fix": "biome format --write . && biome check --write",
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
@@ -63,18 +64,6 @@
     ],
     "*.{json,md,css}": [
       "biome format --write"
-    ]
-  },
-  "pnpm": {
-    "overrides": {
-      "@types/react": "19.2.2",
-      "@types/react-dom": "19.2.2"
-    },
-    "ignoredBuiltDependencies": [
-      "msw"
-    ],
-    "onlyBuiltDependencies": [
-      "sharp"
     ]
   }
 }
