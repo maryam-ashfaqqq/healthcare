@@ -98,7 +98,7 @@ export default function PaymentMethodsPage() {
         <button
           type="button"
           onClick={handleSave}
-          className="rounded-lg bg-cyan-500 px-6 py-3 text-sm font-medium text-white transition hover:bg-cyan-600"
+          className="rounded-lg bg-cyan-500 px-6 py-3 text-sm font-medium text-white transition hover:bg-cyan-650"
         >
           Save Changes
         </button>
