@@ -140,8 +140,8 @@ export default function ProfilePage() {
 
       {/* Success Notification */}
       {showMessage && (
-        <div className="fixed right-6 top-6 z-50 rounded-lg bg-green-500 px-5 py-3 text-sm font-medium text-white shadow-lg">
-          Your profile information has been updated successfully.
+        <div className="fixed right-6 top-6 z-50 rounded-lg bg-[#E0FAFB] px-5 py-3 text-sm font-medium shadow-lg">
+          profile updated successfully.
         </div>
       )}
     </div>

@@ -18,7 +18,7 @@ export default function PaymentMethodsPage() {
     <div className="relative rounded-xl bg-white p-6 shadow-sm">
       {/* Success Popup */}
       {showMessage && (
-        <div className="fixed right-6 top-6 z-50 rounded-lg bg-green-500 px-5 py-3 text-sm font-medium text-white shadow-lg">
+        <div className="fixed right-6 top-6 z-50 rounded-lg bg-[#E0FAFB] px-5 py-3 text-sm font-medium shadow-lg">
           ✓ Changes saved successfully!
         </div>
       )}
