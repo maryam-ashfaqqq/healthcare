@@ -28,15 +28,14 @@ export default function ProfilePage() {
         {/* Profile Image */}
         <div className="flex flex-col items-center">
           <div className="relative">
-            <div className="relative">
+            <div className="relative h-24 w-24 rounded-full overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1494790108377-be9c29b29330"
                 alt="Profile"
                 fill
                 sizes="50vw"
-                priority
                 loading="eager"
-                className="h-24 w-24 rounded-full object-cover"
+                className="object-cover"
               />
 
               <div className="absolute bottom-1 right-1 flex h-7 w-7 items-center justify-center rounded-full bg-cyan-500 text-sm text-white">

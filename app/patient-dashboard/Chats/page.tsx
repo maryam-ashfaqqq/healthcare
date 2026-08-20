@@ -59,7 +59,7 @@ export default function ChatsPage() {
 
   return (
     <main className="min-h-screen bg-gray-50 px-3 py-5 sm:px-4 lg:px-5">
-      <div className="w-full">
+      <div className="w-full max-w-4xl mx-auto">
         {/* Header */}
         <div className="mb-6 flex items-center justify-between">
           <div>
@@ -79,7 +79,7 @@ export default function ChatsPage() {
         </div>
 
         {/* Chat Card */}
-        <div className="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+        <div className="flex flex-col  overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm h-[calc(100vh-180vh)]">
           {/* Doctor Header */}
           <div className="flex items-center justify-between border-b border-gray-200 px-5 py-4">
             <div className="flex items-center gap-3">
@@ -94,7 +94,7 @@ export default function ChatsPage() {
           </div>
 
           {/* Messages */}
-          <div className="h-[500px] space-y-6 overflow-y-auto bg-gray-50 p-5">
+          <div className="flex-1 space-y-4 overflow-y-auto bg-gray-50 p-5">
             {messages.map((message) => (
               <div
                 key={message.id}
@@ -103,9 +103,10 @@ export default function ChatsPage() {
                 }`}
               >
                 <div
-                  className={`max-w-[75%] ${
-                    message.sender === "patient" ? "items-end" : "items-start"
-                  }`}
+                  className={`flex flex-col max-w-[80%]`}
+                  //   `max-w-[75%] ${
+                  //   message.sender === "patient" ? "items-end" : "items-start"
+                  // }`}
                 >
                   {/* Name + Time */}
                   <div
@@ -149,7 +150,7 @@ export default function ChatsPage() {
                   }
                 }}
                 placeholder="Type your message..."
-                className="flex-1 rounded-lg border border-gray-200 px-4 py-3 text-sm text-gray-700 outline-none transition placeholder:text-gray-400 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400"
+                className="flex-1 rounded-lg border border-gray-200 px-4 py-4 text-base text-gray-700 outline-none transition placeholder:text-gray-400 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400"
               />
 
               <button

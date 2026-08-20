@@ -33,7 +33,7 @@ export default function SettingsLayout({
   ]
 
   return (
-    <div className="min-h-screen bg-gray-50 p-6">
+    <div className=" bg-gray-50 p-4 md:p-6">
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-8">
@@ -45,9 +45,9 @@ export default function SettingsLayout({
         </div>
 
         {/* Settings Content */}
-        <div className="flex gap-8">
+        <div className="flex flex-col md:flex-row gap-8 w-full items-start">
           {/* Settings Sidebar */}
-          <aside className="w-56 shrink-0">
+          <aside className="w-full md:w-56 shrink-0">
             <nav className="space-y-2">
               {settingsMenu.map((item) => {
                 const isActive =
@@ -73,7 +73,7 @@ export default function SettingsLayout({
           </aside>
 
           {/* Page Content */}
-          <section className="min-w-0 flex-1">{children}</section>
+          <section className="min-w-0 bg-gray-50 flex-1">{children}</section>
         </div>
       </div>
     </div>

@@ -151,3 +151,12 @@
     @apply bg-background text-foreground;
   }
 }
+html {
+  height: auto;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  height: auto;
+}

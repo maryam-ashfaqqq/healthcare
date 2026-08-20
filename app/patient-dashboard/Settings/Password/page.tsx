@@ -44,7 +44,7 @@ export default function PasswordPage() {
   }
 
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-6">
+    <main className=" bg-gray-50 px-4 py-6">
       <div className="mx-auto w-full max-w-3xl">
         <div className="rounded-2xl bg-white p-6 shadow-sm sm:p-8">
           {/* Heading */}

@@ -95,8 +95,8 @@ export default function AppointmentsPage() {
 
       {/* Appointments Table */}
       <section className="overflow-hidden rounded-xl border bg-white">
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[900px] text-left text-sm">
+        <div className="overflow-x-auto w-full">
+          <table className="w-full min-w-[400px] text-left text-sm">
             <thead className="border-b bg-slate-50">
               <tr>
                 <th className="px-5 py-4 font-medium text-slate-600">
